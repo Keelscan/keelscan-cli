@@ -55,7 +55,7 @@ runs:
       env:
         # The release this copy of the action was published with. Changed
         # only in a release pull request, with Cargo.toml's version.
-        KEELSCAN_CLI_VERSION: "1.0.0"
+        KEELSCAN_CLI_VERSION: "1.0.1"
         GH_TOKEN: ${{ github.token }}
       run: |
         set -euo pipefail
