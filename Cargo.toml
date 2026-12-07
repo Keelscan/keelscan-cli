@@ -12,9 +12,8 @@ publish = false
 name = "keelscan"
 path = "src/main.rs"
 
-# The same crates and features as the Keelscan engine: HTTPS through rustls
-# with the ring provider and the Mozilla roots compiled in, so the binary
-# needs no system TLS library.
+# HTTPS through rustls with the ring provider and the Mozilla roots compiled
+# in, so the binary needs no system TLS library.
 [dependencies]
 rustls = { version = "0.23.48", default-features = false, features = ["ring", "std", "tls12"] }
 serde = { version = "1.0.229", default-features = false, features = ["std", "derive"] }

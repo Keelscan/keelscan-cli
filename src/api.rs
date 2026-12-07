@@ -10,8 +10,7 @@ const USER_AGENT: &str = concat!("keelscan-cli/", env!("CARGO_PKG_VERSION"));
 const MAX_ANSWER_BYTES: u64 = 4 * 1024 * 1024;
 
 /// `ring` lacks post-quantum key exchange, which is why rustls marks it
-/// deprecated; it keeps the build free of a large C toolchain, as in the
-/// Keelscan engine.
+/// deprecated; it keeps the build free of a large C toolchain.
 #[allow(deprecated)]
 fn crypto() -> Arc<rustls::crypto::CryptoProvider> {
     Arc::new(rustls::crypto::ring::default_provider())
